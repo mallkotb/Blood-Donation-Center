@@ -9,10 +9,10 @@ using namespace std;
 int main() {
 	int choice;
 	do {
-		cout << "\n---------- Blood Donation Center ----------\n";
+		cout << "\n---------- BLOOD DONATION CENTER ----------\n";
 		cout << "1.Recent donation updates (Stack)\n";
 		cout << "2.Screening queue (Queue)\n";
-		cout << "3.Donor profiles (linkes list)\n";
+		cout << "3.Donor profiles (Linked List)\n";
 		cout << "4.Donor lookup by ID (BST)\n";
 		cout << "5.Exit\n";
 
